@@ -19,6 +19,7 @@ import { detectModuleFolder,
          escapeHtml }                from './core/utils.js';
 import { sanitizeItemDataPf2e,
          tryFixItemValidationError } from './sanitizer.js';
+import { automateDocumentData }   from './core/automation/effects-foundry.js';
 
 const MODULE_FOLDER  = detectModuleFolder('Pf2eStoreGenerator');
 const STORE_ENDPOINT = `${N8N_BASE}/webhook/pf2e-store-builder`;
@@ -156,6 +157,7 @@ export class Pf2eStoreAdapter extends SystemAdapter {
     for (const rawItem of inventory) {
       if (!rawItem || typeof rawItem !== 'object') continue;
       sanitizeItemDataPf2e(rawItem, null);
+      await automateDocumentData(rawItem, { kind: 'item' });
       if (folder) rawItem.folder = folder.id;
 
       let item = null, attempts = 0;

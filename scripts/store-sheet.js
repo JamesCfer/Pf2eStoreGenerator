@@ -19,6 +19,7 @@ import { postToN8n } from './core/adapter.js';
 import { Storage } from './core/storage.js';
 import { N8N_BASE, devUrl, isDevMode } from './core/n8n.js';
 import { sanitizeItemDataPf2e } from './sanitizer.js';
+import { automateDocumentData } from './core/automation/effects-foundry.js';
 
 const MODULE_ID = 'Pf2eStoreGenerator';
 const WIKI_ENDPOINT = `${N8N_BASE}/webhook/pf2e-wiki-item`;
@@ -950,6 +951,7 @@ export class StoreSheet extends HandlebarsApplicationMixin(ApplicationV2) {
       const raw = data.foundryItem || data.item;
       if (!raw || typeof raw !== 'object') throw new Error('No item data returned.');
       sanitizeItemDataPf2e(raw, null);
+      await automateDocumentData(raw, { kind: 'item' });
       const store = this._getStoreClone();
       if (store.itemFolderId && game.folders.get(store.itemFolderId)) raw.folder = store.itemFolderId;
       const item = await Item.create(raw);

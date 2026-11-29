@@ -140,6 +140,18 @@ export const ALL_MODULES = [
     manifest:    'https://github.com/JamesCfer/ai-battle-map-maker/releases/download/latest/module.json',
     pitch:       'Describe a place and get a battle map scene with walls and lights.',
   },
+  {
+    id:          'Sf2eNpcMaker',
+    systems:     ['sf2e'],
+    label:       'Starfinder 2e NPC',
+    icon:        'fa-solid fa-user-astronaut',
+    accentClass: 'card--pf2e',
+    description: 'Generate Starfinder 2e NPCs and aliens with working rule elements.',
+    github:      'https://github.com/JamesCfer/Sf2eNpcMaker',
+    install:     'https://github.com/JamesCfer/Sf2eNpcMaker/releases/latest',
+    manifest:    'https://github.com/JamesCfer/Sf2eNpcMaker/releases/download/latest/module.json',
+    pitch:       'Starfinder 2e NPCs and aliens from one sentence.',
+  },
 ];
 
 /**
