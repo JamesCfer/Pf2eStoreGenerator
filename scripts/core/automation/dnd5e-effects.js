@@ -4,7 +4,7 @@
  * Fills in what a generated item or NPC feature needs to work on the sheet:
  *   - Active Effects (transfer) for constant benefits: AC, saves, checks, skills,
  *     attack/damage, spell DC, resistances/immunities, speeds, senses, advantage.
- *   - Aura effects tagged for the Active Auras module (dnd5e has no native auras).
+ *   - Aura effects tagged for the Active Auras module, applied natively by core/native-auras.js when it is absent.
  *   - Activities for features whose text has a save or a damage roll, so the
  *     button on the sheet rolls the right thing instead of a blank utility card.
  *
@@ -255,7 +255,7 @@ export function automateDnd5eItem(item, opts = {}) {
     item.effects.push({
       _id: rid(item.name + 'aura' + a.aura.radius), name: `${item.name} (Aura)`, img: item.img || 'icons/svg/aura.svg', type: 'base',
       changes: a.changes, disabled: false, transfer: true, duration: { startTime: null }, statuses: [],
-      description: `<p>Aura, ${a.aura.radius} ft. Automated by the Active Auras module when installed.</p>`,
+      description: `<p>Aura, ${a.aura.radius} ft. Applied to creatures in range by Active Auras, or natively when it is absent.</p>`,
       flags: {
         cfer: { automation: true, aura: a.aura },
         ActiveAuras: { isAura: true, aura: a.aura.aura, radius: String(a.aura.radius), alignment: '', type: '', ignoreSelf: a.aura.ignoreSelf, height: false, hidden: false, displayTemp: false, hostile: a.aura.aura === 'Enemy', onlyOnce: false, wallsBlock: 'system' },
