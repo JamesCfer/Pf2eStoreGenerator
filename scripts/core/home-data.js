@@ -152,6 +152,18 @@ export const ALL_MODULES = [
     manifest:    'https://github.com/JamesCfer/Sf2eNpcMaker/releases/download/latest/module.json',
     pitch:       'Starfinder 2e NPCs and aliens from one sentence.',
   },
+  {
+    id:          'Sf2eItemGenerator',
+    systems:     ['sf2e'],
+    label:       'Starfinder 2e Item',
+    icon:        'fa-solid fa-rocket',
+    accentClass: 'card--pf2e',
+    description: 'Generate Starfinder 2e items and gear with working rule elements.',
+    github:      'https://github.com/JamesCfer/Sf2eItemGenerator',
+    install:     'https://github.com/JamesCfer/Sf2eItemGenerator/releases/latest',
+    manifest:    'https://github.com/JamesCfer/Sf2eItemGenerator/releases/download/latest/module.json',
+    pitch:       'Starfinder 2e gear and gadgets from one sentence.',
+  },
 ];
 
 /**
