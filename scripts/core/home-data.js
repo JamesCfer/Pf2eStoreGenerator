@@ -164,6 +164,18 @@ export const ALL_MODULES = [
     manifest:    'https://github.com/JamesCfer/Sf2eItemGenerator/releases/download/latest/module.json',
     pitch:       'Starfinder 2e gear and gadgets from one sentence.',
   },
+  {
+    id:          'Sf1eItemGenerator',
+    systems:     ['sfrpg'],
+    label:       'Starfinder 1e Item',
+    icon:        'fa-solid fa-rocket',
+    accentClass: 'card--pf2e',
+    description: 'Generate Starfinder 1e items and gear from one sentence.',
+    github:      'https://github.com/JamesCfer/Sf1eItemGenerator',
+    install:     'https://github.com/JamesCfer/Sf1eItemGenerator/releases/latest',
+    manifest:    'https://github.com/JamesCfer/Sf1eItemGenerator/releases/download/latest/module.json',
+    pitch:       'Starfinder 1e gear and gadgets from one sentence.',
+  },
 ];
 
 /**
