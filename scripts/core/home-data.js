@@ -176,6 +176,18 @@ export const ALL_MODULES = [
     manifest:    'https://github.com/JamesCfer/Sf1eItemGenerator/releases/download/latest/module.json',
     pitch:       'Starfinder 1e gear and gadgets from one sentence.',
   },
+  {
+    id:          'Sf1eNpcMaker',
+    systems:     ['sfrpg'],
+    label:       'Starfinder 1e NPC',
+    icon:        'fa-solid fa-user-astronaut',
+    accentClass: 'card--pf2e',
+    description: 'Generate Starfinder 1e NPCs and aliens from one sentence.',
+    github:      'https://github.com/JamesCfer/Sf1eNpcMaker',
+    install:     'https://github.com/JamesCfer/Sf1eNpcMaker/releases/latest',
+    manifest:    'https://github.com/JamesCfer/Sf1eNpcMaker/releases/download/latest/module.json',
+    pitch:       'Starfinder 1e NPCs and aliens from one sentence.',
+  },
 ];
 
 /**
